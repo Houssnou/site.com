@@ -192,12 +192,15 @@
         <div class="container">
           <h3 class="section-title">contact<span> form</span></h3>
           <form
-            class="rd-form rd-mailform"
-            data-form-output="form-output-global"
-            data-form-type="contact"
+            class="rd-form"
             method="post"
-            action="bat/rd-mailform.php"
+            action="https://api.web3forms.com/submit"
           >
+            <input type="hidden" name="access_key" value="6b13a76e-378c-45c2-86f3-d45412fe646b" />
+            <input type="hidden" name="subject" value="Website request - Roadside Mobile Tire" />
+            <input type="hidden" name="from_name" value="roadsidemobiletire.com" />
+            <input type="hidden" name="redirect" value="https://www.roadsidemobiletire.com/thank-you.html" />
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none" tabindex="-1" autocomplete="off" />
             <div class="row row-30">
               <div class="col-sm-6 col-lg-4">
                 <div class="form-wrap">
@@ -206,7 +209,7 @@
                     id="contact-name"
                     type="text"
                     name="name"
-                    data-constraints="@Required"
+                    required
                   />
                   <label class="form-label" for="contact-name">Your Name</label>
                 </div>
@@ -218,7 +221,7 @@
                     id="contact-email"
                     type="email"
                     name="email"
-                    data-constraints="@Email @Required"
+                    required
                   />
                   <label class="form-label" for="contact-email">E-mail</label>
                 </div>
@@ -228,9 +231,9 @@
                   <input
                     class="form-input"
                     id="contact-phone"
-                    type="text"
+                    type="tel"
                     name="phone"
-                    data-constraints="@Numeric"
+                    autocomplete="tel"
                   />
                   <label class="form-label" for="contact-phone">Phone</label>
                 </div>
@@ -244,7 +247,7 @@
                     class="form-input"
                     id="contact-message"
                     name="message"
-                    data-constraints="@Required"
+                    required
                   ></textarea>
                 </div>
               </div>
