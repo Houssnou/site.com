@@ -37,6 +37,19 @@
       }
     </style>
   	<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TireShop", "name": "Roadside Mobile Tire", "url": "https://www.roadsidemobiletire.com/", "telephone": "+1-973-563-8352", "email": "rmobiletire@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "180 Jelliff Ave", "addressLocality": "Newark", "addressRegion": "NJ", "postalCode": "07108", "addressCountry": "US"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "areaServed": ["Essex County, NJ", "Passaic County, NJ", "Bergen County, NJ", "Hudson County, NJ", "Morris County, NJ", "Union County, NJ"], "paymentAccepted": "Cash, Credit Card"}</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-E5W32CSH8E"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-E5W32CSH8E');
+		// Count taps on any phone link as a call lead
+		document.addEventListener('click', function (e) {
+			var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+			if (a) gtag('event', 'phone_call_click', { phone_number: a.getAttribute('href').slice(4), link_location: location.pathname });
+		});
+	</script>
 </head>
 
   <body>
