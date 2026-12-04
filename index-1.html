@@ -36,7 +36,20 @@
         display: block;
       }
     </style>
-  </head>
+  	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-E5W32CSH8E"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-E5W32CSH8E');
+		// Count taps on any phone link as a call lead
+		document.addEventListener('click', function (e) {
+			var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+			if (a) gtag('event', 'phone_call_click', { phone_number: a.getAttribute('href').slice(4), link_location: location.pathname });
+		});
+	</script>
+</head>
 
   <body>
     <div class="ie-panel">
